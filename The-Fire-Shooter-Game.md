@@ -22,4 +22,17 @@ Enemies
 
 <img width="1081" alt="Screenshot 2023-01-23 at 12 35 44" src="https://user-images.githubusercontent.com/116195400/214041208-9250c153-c5df-43e9-a870-bcf40e1da50c.png">
 
+## Game Walk Through
+Moving the Player
+
+Enemies coming from 8 directions and following the player
+
+Player defeat one enemy and get one score and 5 cash
+
+Hea
+
+Losing the Game
+
+
+
 
