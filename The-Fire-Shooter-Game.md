@@ -2,6 +2,18 @@
 
 Our game is called the 'The Fire Shooter'. The shooter will aim to shoot all the enemies from eight directions avoiding being attacked from them, to protect the land.
 
+# User Requirements: 
+1. The main aim for this game is to conquer the land from the enemies. 
+2. The shooter shoots all the enemies
+3. If the shooter kills one enemy, then the score increases by 1 and the cash increases by 5. 
+4. The shooter can click the "WeaponButton" to upgrade 2 levels of weapons, using the cash which the shooter has collected. 
+5. The enemies can attack the shooter from 8 directions constantly. 
+6. As the game progresses, the attacking speed will increase, and game will get tough. 
+7. The game contains sound effects.
+8. The game has a health bar for the player to see their character’s health. 
+9. The player has a super power to boost strength and there' a bar to see how much superpower they used
+10. The player will lose the game if they get attacked by the enemies and lose all health bars, otherwise the game will continue.
+
 Characters:
 
 The Player
