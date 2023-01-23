@@ -33,7 +33,25 @@ Health Bar reduces while the enemy attacks the player
 
 Health Bar increases while the player shoots the enemy
 
+Super Power upgraded when the super power bar if full
+
+If the player gets 150 cash the weapon could be upgraded.
+
+The Player upgrade the weapon twice.
+
 Losing the Game
+
+It displays the message as how long you survived in the screen.
+
+
+
+
+<img width="1408" alt="1" src="https://user-images.githubusercontent.com/116195400/214045960-54bed807-b50c-4486-972b-c3a653b22392.png">
+
+
+
+
+
 
 
 
