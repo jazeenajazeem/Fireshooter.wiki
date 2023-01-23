@@ -29,7 +29,9 @@ Enemies coming from 8 directions and following the player
 
 Player defeat one enemy and get one score and 5 cash
 
-Hea
+Health Bar reduces while the enemy attacks the player
+
+Health Bar increases while the player shoots the enemy
 
 Losing the Game
 
